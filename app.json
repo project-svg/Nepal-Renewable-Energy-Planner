@@ -1,0 +1,41 @@
+{
+  "name": "Nepal Renewable Energy Planner",
+  "description": "A comprehensive renewable energy planning tool for Nepal with cost calculators, site suitability analysis, and government subsidy information",
+  "repository": "https://github.com/yourusername/nepal-renewable-energy-planner",
+  "logo": "https://cdn.jsdelivr.net/npm/heroicons@1.0.6/outline/lightning-bolt.svg",
+  "keywords": [
+    "renewable-energy",
+    "nepal",
+    "solar",
+    "hydropower",
+    "geothermal",
+    "calculator",
+    "sustainability"
+  ],
+  "image": "heroku/nodejs",
+  "env": {
+    "GOOGLE_MAPS_API_KEY": {
+      "description": "Google Maps API key for location services and mapping",
+      "required": true
+    },
+    "NODE_ENV": {
+      "description": "Node environment",
+      "value": "production"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "hobby"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "addons": [],
+  "scripts": {
+    "postdeploy": "echo 'Deployment completed successfully!'"
+  }
+}
